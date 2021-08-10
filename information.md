@@ -1,0 +1,1 @@
+# basically this bot was made for someone but its not needed now nor finished so ig do whatever with it? 
